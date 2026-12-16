@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name | Full Stack Web Developer</title>
+    <!-- Local Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="bg-dark text-light">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">&lt;YourName /&gt;</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="py-5 text-center container">
+        <div class="row py-lg-5">
+            <div class="col-lg-8 col-md-10 mx-auto">
+                <span class="badge bg-primary mb-3">Full Stack Web Developer</span>
+                <h1 class="display-4 fw-bold">Hi, I'm <span class="text-primary">Your Name</span></h1>
+                <p class="lead text-secondary my-4">
+                    Code Institute graduate building responsive, accessible web applications with Python, Django,
+                    JavaScript, and modern AI workflows.
+                </p>
+                <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+                    <a href="#projects" class="btn btn-primary btn-lg px-4">View My Work</a>
+                    <a href="#contact" class="btn btn-outline-light btn-lg px-4">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5 bg-black bg-opacity-25">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Technical Stack</h2>
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="p-4 border border-secondary rounded h-100">
+                        <i class="bi bi-window-sidebar fs-1 text-primary mb-3"></i>
+                        <h4>Frontend</h4>
+                        <p class="text-secondary mb-0">HTML5, CSS3, Bootstrap 5, JavaScript (ES6+), Responsive Design
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border border-secondary rounded h-100">
+                        <i class="bi bi-server fs-1 text-primary mb-3"></i>
+                        <h4>Backend & Data</h4>
+                        <p class="text-secondary mb-0">Python, Django, PostgreSQL, REST APIs, Git & GitHub</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border border-secondary rounded h-100">
+                        <i class="bi bi-cpu fs-1 text-primary mb-3"></i>
+                        <h4>AI & Workflow</h4>
+                        <p class="text-secondary mb-0">AI-Assisted Development, Agile Methodologies, Heroku/Render
+                            Deployment</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Featured Projects</h2>
+            <div class="row g-4" id="project-grid">
+                <!-- Project 1 -->
+                <div class="col-md-4">
+                    <div class="card bg-dark border-secondary h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-light">Full-Stack Django Capstone</h5>
+                            <p class="card-text text-secondary flex-grow-1">
+                                Brief description of the problem your capstone solves, key features, and user
+                                authentication.
+                            </p>
+                            <div class="mb-3">
+                                <span class="badge bg-secondary">Python</span>
+                                <span class="badge bg-secondary">Django</span>
+                                <span class="badge bg-secondary">PostgreSQL</span>
+                            </div>
+                            <div class="d-flex gap-2">
+                                <a href="#" target="_blank" class="btn btn-sm btn-primary">Live Demo</a>
+                                <a href="#" target="_blank" class="btn btn-sm btn-outline-light">GitHub Repo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="col-md-4">
+                    <div class="card bg-dark border-secondary h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-light">Interactive JS Application</h5>
+                            <p class="card-text text-secondary flex-grow-1">
+                                Brief description of your JavaScript milestone project showcasing DOM manipulation and
+                                logic.
+                            </p>
+                            <div class="mb-3">
+                                <span class="badge bg-secondary">JavaScript</span>
+                                <span class="badge bg-secondary">HTML5</span>
+                                <span class="badge bg-secondary">CSS3</span>
+                            </div>
+                            <div class="d-flex gap-2">
+                                <a href="#" target="_blank" class="btn btn-sm btn-primary">Live Demo</a>
+                                <a href="#" target="_blank" class="btn btn-sm btn-outline-light">GitHub Repo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="col-md-4">
+                    <div class="card bg-dark border-secondary h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-light">AI / Hackathon Project</h5>
+                            <p class="card-text text-secondary flex-grow-1">
+                                Brief description of how you integrated AI tools or collaborated in an Agile sprint.
+                            </p>
+                            <div class="mb-3">
+                                <span class="badge bg-secondary">Python</span>
+                                <span class="badge bg-secondary">Bootstrap</span>
+                                <span class="badge bg-secondary">AI Tools</span>
+                            </div>
+                            <div class="d-flex gap-2">
+                                <a href="#" target="_blank" class="btn btn-sm btn-primary">Live Demo</a>
+                                <a href="#" target="_blank" class="btn btn-sm btn-outline-light">GitHub Repo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <footer id="contact" class="py-5 border-top border-secondary text-center">
+        <div class="container">
+            <h3 class="fw-bold mb-3">Let's Connect</h3>
+            <p class="text-secondary mb-4">Open to junior full-stack and frontend developer opportunities.</p>
+            <div class="d-flex justify-content-center gap-3 mb-4">
+                <a href="https://github.com" target="_blank" class="btn btn-outline-light">
+                    <i class="bi bi-github"></i> GitHub
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="btn btn-outline-light">
+                    <i class="bi bi-linkedin"></i> LinkedIn
+                </a>
+                <a href="mailto:your.email@example.com" class="btn btn-primary">
+                    <i class="bi bi-envelope"></i> Email Me
+                </a>
+            </div>
+            <p class="text-secondary small mb-0">&copy; <span id="year"></span> Your Name. Built with Bootstrap 5.</p>
+        </div>
+    </footer>
+
+    <!-- Local Bootstrap JS Bundle -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
