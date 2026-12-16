@@ -2,6 +2,79 @@ html {
     scroll-behavior: smooth;
 }
 
+/* Navbar Brand Image */
+.navbar-brand-img {
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 50%;
+    border: 2px solid #0d6efd;
+}
+
+/* Hero Carousel */
+.hero-carousel-wrapper {
+    position: relative;
+    min-height: 540px;
+    overflow: hidden;
+}
+
+.hero-slide-img {
+    height: 540px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center 55%;
+    filter: brightness(0.45);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(18, 20, 23, 0.55) 0%,
+        rgba(18, 20, 23, 0.85) 100%
+    );
+    z-index: 2;
+}
+
+/* About Section with Tech Background */
+.about-section-bg {
+    position: relative;
+    background-image: linear-gradient(
+        rgba(13, 17, 23, 0.84),
+        rgba(13, 17, 23, 0.90)
+    ), url("../images/about-bg.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: scroll;
+}
+
+.about-card {
+    background-color: rgba(20, 24, 30, 0.88);
+    backdrop-filter: blur(6px);
+}
+
+.profile-avatar {
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 50%;
+    border: 3px solid #0d6efd;
+}
+
+.brand-showcase-img {
+    width: 100%;
+    max-width: 220px;
+    height: 220px;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 0.75rem;
+    border: 1px solid #495057;
+}
+
+/* Project Cards */
 .card {
     transition: transform 0.2s ease, border-color 0.2s ease;
 }
